@@ -6,3 +6,9 @@ export function sum(a, b) {
 export function multiply(a, b) {
     return a * b;
 }
+
+export function power(base, exp) {
+    let out = 1;
+    for (let i = 0; i < exp; i++) out *= base;
+    return out;
+}
